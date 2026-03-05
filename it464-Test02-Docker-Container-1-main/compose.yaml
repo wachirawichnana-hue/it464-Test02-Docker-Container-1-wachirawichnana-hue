@@ -77,8 +77,8 @@ volumes:
 
 configs:
   my-nginx-conf:
-file: ./it464-Test02-Docker-Container-1-main\it464-Test02-Docker-Container-1-main/my-nginx.conf # (5.2) เติมชื่อโฟลเดอร์ที่เก็บไฟล์คอนฟิก
+file: ./nginx/my-nginx.conf # (5.2) เติมชื่อโฟลเดอร์ที่เก็บไฟล์คอนฟิก
 
 secrets:
   db_root_pass:
-file: ./it464-Test02-Docker-Container-1-main\it464-Test02-Docker-Container-1-main\secrets # (5.3) เติมชื่อโฟลเดอร์และไฟล์ที่เก็บรหัสผ่านของฐานข้อมูล
+file: ./secrets/db_root_pass.txt # (5.3) เติมชื่อโฟลเดอร์และไฟล์ที่เก็บรหัสผ่านของฐานข้อมูล
